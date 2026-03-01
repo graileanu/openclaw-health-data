@@ -1,0 +1,9 @@
+{
+  "id": "health-data",
+  "kind": "tool",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {}
+  }
+}
